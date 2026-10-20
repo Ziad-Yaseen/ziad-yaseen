@@ -12,20 +12,20 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 🎓 Secound-level student at the **Faculty of Computers and Artificial Intelligence**.
-- 📱 Learning **Flutter** for mobile application development.
-- 🧩 Actively practicing competitive programming and solving problems on **Codeforces** , **LeetCode** and in university contests.
-- 💻 Building cross-platform mobile applications using **Flutter & Dart**.
-- 🧠 Competitive Programmer (C++), active on Codeforces and preparing for **ICPC 2026**.
-- 🚀 Currently developing **Elmobarmej** (Educational Platform).
-- 🎨 I enjoy customizing development environments and using tools like Figma & Canva for UI/UX.
-- 🎯 **Goal:** Build a strong programming foundation to become a professional **Flutter App Developer**.
+-  Secound-level student at the **Faculty of Computers and Artificial Intelligence**.
+-  Learning **Flutter** for mobile application development.
+-  Actively practicing competitive programming and solving problems on **Codeforces** , **LeetCode** and in university contests.
+-  Building cross-platform mobile applications using **Flutter & Dart**.
+-  Competitive Programmer (C++), active on Codeforces and preparing for **ICPC 2026**.
+-  Currently developing **Elmobarmej** (Educational Platform).
+-  I enjoy customizing development environments and using tools like Figma & Canva for UI/UX.
+-  **Goal:** Build a strong programming foundation to become a professional **Flutter App Developer**.
   
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 **Languages:**
 <p align="left">
@@ -50,14 +50,14 @@
 
 ---
 
-### 🌱 Currently Learning & Exploring
+###  Currently Learning & Exploring
 - Advanced State Management in Flutter (Bloc/Cubit, Riverpod).
 - Clean Architecture & SOLID Principles.
 - Advanced Graph Algorithms and Dynamic Programming for CP.
 
 ---
 
-### 🚀 Key Projects
+###  Key Projects
 
 - **Elmobarmej (Educational Platform) | Flutter, Dart:** Currently developing a comprehensive educational application focusing on scalable architecture, state management, and a highly customized user interface.
 - **Toku Learning App | Flutter, Dart:** Built an interactive language learning application for English and Japanese vocabulary, featuring integrated audio pronunciation and a clean modular architecture.
@@ -69,7 +69,7 @@
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ziad-yaseen&theme=radical&hide_border=true" alt="Ziad's GitHub streak" height="170" />
@@ -78,8 +78,8 @@
 
 ---
 
-### 🏆 Competitive Programming
-**🧩 Codeforces Stats**
+###  Competitive Programming
+** Codeforces Stats**
 <p align="center">
   <!-- Codeforces Stats -->
   <a href="https://codeforces.com/profile/Dark_ZID">
@@ -87,7 +87,7 @@
   </a>
 </p>
 
-**📈 Codeforces Rating Graph**
+** Codeforces Rating Graph**
 <p align="center">
 <a href="https://codeforces.com/profile/Dark_ZID">
     <img src="https://codeforces-stats-jet.vercel.app/api/graph?username=Dark_ZID&theme=dark" alt="Ziad's Codeforces Rating Graph" />
@@ -95,7 +95,7 @@
   </p>
 <br>
 
-**📈 Leetcode profile**
+** Leetcode profile**
 <div align="center">
   <!-- LeetCode Stats -->
   <a href="https://leetcode.com/Ziad_Yaseen/">
@@ -106,12 +106,12 @@
 ---
 
 ### ⚡ Fun Facts
-- 🖥️ I love tweaking my OS with custom macOS themes and icons to create the perfect development environment.
-- 🎮 When I'm not coding or debugging, you will probably find me playing *Yu-Gi-Oh! Master Duel* or brainstorming my next project idea.
+-  I love tweaking my OS with custom macOS themes and icons to create the perfect development environment.
+-  When I'm not coding or debugging, you will probably find me playing *Yu-Gi-Oh! Master Duel* or brainstorming my next project idea.
 
 ---
 
-### 📫 Let's Connect!
+###  Let's Connect!
 
 <p align="center">
   <a href="mailto:ziadyaseen.dev@gmail.com">
