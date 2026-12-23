@@ -93,10 +93,32 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 <img src="divider.svg" width="100%" alt=""/>
 
 <h2 align="center">📜 Certificates</h2>
-<p align="center">
-  <a href="https://drive.google.com/file/d/19-UyTqO4l7qbvjTjsFnKCJSj5tI-d0sL/view?usp=sharing"><img src="cert-mvvm.svg" width="49%" alt="Flutter MVVM workshop certificate from CS Academy"/></a>
-  <a href="https://drive.google.com/file/d/1U8EEaKtrm25BIgA6NA3_I2oZkM6-nPU3/view"><img src="cert-icpc.svg" width="49%" alt="ICPC ECPC 2026 certificate of achievement"/></a>
-</p>
+
+<table>
+<tr>
+<td width="70%" valign="middle">
+<h3>Flutter MVVM Workshop</h3>
+<p><b>CS Academy</b> · Certificate of Appreciation</p>
+<p>Completed the workshop with outstanding performance. It focused on MVVM: keeping UI, logic and data apart, so Flutter apps stay clean and easy to maintain.</p>
+<p><a href="https://drive.google.com/file/d/19-UyTqO4l7qbvjTjsFnKCJSj5tI-d0sL/view?usp=sharing">View certificate →</a></p>
+</td>
+<td width="30%" align="center">
+<img src="medal-mvvm.svg" width="120" alt="MVVM certificate medal"/>
+</td>
+</tr>
+<tr>
+<td width="70%" valign="middle">
+<h3>ICPC ECPC Qualifications 2026</h3>
+<p><b>ICPC</b> · Certificate of Achievement · 20 August 2026</p>
+<p>Competed for South Valley National University. Placed 97th in the contest and 8th in my university, solving algorithmic problems under time pressure.</p>
+<p><a href="https://drive.google.com/file/d/1U8EEaKtrm25BIgA6NA3_I2oZkM6-nPU3/view">View certificate →</a></p>
+</td>
+<td width="30%" align="center">
+<img src="medal-icpc.svg" width="120" alt="ICPC certificate medal"/>
+</td>
+</tr>
+</table>
+
 <img src="divider.svg" width="100%" alt=""/>
 
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
