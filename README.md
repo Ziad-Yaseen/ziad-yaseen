@@ -175,8 +175,16 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 </tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+---
 
+<h2 align="center">⚡ GitHub activity</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ziad-Yaseen&hide_border=true&background=00000000&ring=54C5F8&fire=54C5F8&currStreakLabel=54C5F8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA0D0&dates=7F85B8&stroke=3A3F7A"/>
+    <img src="https://streak-stats.demolab.com?user=Ziad-Yaseen&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=6E7781&stroke=D0D7DE" alt="Ziad's GitHub streak" width="640"/>
+  </picture>
+</p>
+<img src="divider.svg" width="100%" alt=""/>
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
