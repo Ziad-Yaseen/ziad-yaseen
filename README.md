@@ -67,6 +67,29 @@
 
 <img src="divider.svg" width="100%" alt=""/>
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
+<h2>👋 About me</h2>
+
+I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far can an app go without a server?</b>
+
+- 🎓 <b>Now:</b> Computer Science & AI student at SVNU
+- 📚 <b>Training:</b> Flutter graduate of NTI, currently with GDG
+- 📇 <b>Shipped:</b> <b>card.</b>, digital business cards that work offline, and <a href="https://apkpure.com/aranco/com.ziadyaseen.aranco">Aranco</a>
+- 🔭 <b>Focus:</b> apps that run on the client's phone with no monthly subscription
+- 🏆 <b>Competitive programming:</b> 97th in ICPC ECPC Qualifications 2026, 8th in my university
+
+</td>
+<td width="40%" align="center">
+<img src="about-orbit.svg" width="100%" alt="Animated orbit of Dart and C++"/>
+</td>
+</tr>
+</table>
+
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
