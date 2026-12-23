@@ -183,6 +183,16 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
   </picture>
 </p>
 <img src="divider.svg" width="100%" alt=""/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ziad-Yaseen/Ziad-Yaseen/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Ziad-Yaseen/Ziad-Yaseen/output/snake.svg" alt="Contribution snake" width="100%"/>
+  </picture>
+</p>
+
+<img src="footer.svg" width="100%" alt="Thanks for visiting"/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
