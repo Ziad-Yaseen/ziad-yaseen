@@ -121,6 +121,38 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 
 <img src="divider.svg" width="100%" alt=""/>
 
+<h2 align="center">🔥 Toolbelt</h2>
+
+<h3 align="center">📱 Mobile</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/BLoC%20%2F%20Cubit-13B9FD?style=for-the-badge" alt="BLoC and Cubit"/>
+  <img src="https://img.shields.io/badge/Riverpod-4F46E5?style=for-the-badge" alt="Riverpod"/>
+  <img src="https://img.shields.io/badge/Provider-7C3AED?style=for-the-badge" alt="Provider"/>
+  <img src="https://img.shields.io/badge/go__router-1F2937?style=for-the-badge" alt="go_router"/>
+  <img src="https://img.shields.io/badge/Dio-0F766E?style=for-the-badge" alt="Dio"/>
+  <img src="https://img.shields.io/badge/XML-E37933?style=for-the-badge&logo=xml&logoColor=white" alt="XML"/>
+</p>
+
+<h3 align="center">🗄️ Data &amp; Services</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-334155?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+<h3 align="center">⚙️ Engineering</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,cpp,c,java,python,firebase,sqlite&perline=8" alt="Flutter, Dart, C++, C, Java, Python, Firebase, SQLite"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,clion,figma,linux,windows&perline=8" alt="Git, GitHub, VS Code, Android Studio, CLion, Figma, Linux, Windows"/>
+</p>
+
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
