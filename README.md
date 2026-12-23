@@ -12,6 +12,37 @@
   <a href="https://leetcode.com/Ziad_Yaseen/"><img src="btn-leetcode.svg" width="150" alt="LeetCode"/></a>
 </p>
 <img src="card-app.svg" width="100%" alt="card.: digital business card app, no server, QR and link sharing, built with Flutter"/>
+
+<h2 align="center">💼 Why hire me</h2>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h1 align="center">📱</h1>
+<h3 align="center">I finish the apps I start</h3>
+<p>Built <b>card.</b>, my NTI Flutter graduation project: multiple digital business cards, QR and link sharing, scanning, backup and restore. <b>It works offline.</b></p>
+</td>
+<td width="33%" valign="top">
+<h1 align="center">🧩</h1>
+<h3 align="center">I solve problems under pressure</h3>
+<p>C++ competitive programmer. <b>97th place</b> in ICPC ECPC Qualifications 2026 and <b>8th in my university</b>.</p>
+</td>
+<td width="33%" valign="top">
+<h1 align="center">🧠</h1>
+<h3 align="center">I can explain my decisions</h3>
+<p>card. runs <b>without a backend</b>. That buys privacy and zero running cost, and gives up live updates and analytics. I chose that trade-off knowingly.</p>
+</td>
+</tr>
+</table>
+
+<p align="center">
+<b>Looking for:</b> Flutter internships · Freelance mobile apps<br/>
+<b>Based in:</b> Egypt<br/>
+📫 <a href="mailto:ziadyaseen.dev@gmail.com">ziadyaseen.dev@gmail.com</a>
+</p>
+
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
