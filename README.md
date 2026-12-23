@@ -92,6 +92,13 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 <img src="how-i-build.svg" width="100%" alt="How I build an app: idea, design, structure, state, data, testing, shipping"/>
 <img src="divider.svg" width="100%" alt=""/>
 
+<h2 align="center">📜 Certificates</h2>
+<p align="center">
+  <a href="https://drive.google.com/file/d/19-UyTqO4l7qbvjTjsFnKCJSj5tI-d0sL/view?usp=sharing"><img src="cert-mvvm.svg" width="49%" alt="Flutter MVVM workshop certificate from CS Academy"/></a>
+  <a href="https://drive.google.com/file/d/1U8EEaKtrm25BIgA6NA3_I2oZkM6-nPU3/view"><img src="cert-icpc.svg" width="49%" alt="ICPC ECPC 2026 certificate of achievement"/></a>
+</p>
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
