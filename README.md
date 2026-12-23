@@ -153,6 +153,30 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 
 <img src="divider.svg" width="100%" alt=""/>
 
+<table>
+<tr>
+<td width="48%" valign="top">
+
+<h3>🕒 Latest work</h3>
+
+- <a href="https://github.com/Ziad-Yaseen/ramadan_countdown">ramadan_countdown</a>: live countdown that changes with the Hijri calendar
+- <a href="https://github.com/Ziad-Yaseen/workspace_booking_app">workspace_booking_app</a>: books the college workspace in one tap
+- <a href="https://apkpure.com/aranco/com.ziadyaseen.aranco">Aranco</a>: Arabic and Franco-Arabic converter
+- <a href="https://github.com/Ziad-Yaseen/glass_calculator">glass_calculator</a>: glass-style calculator
+- <b>card.</b>: digital business cards with no server
+
+</td>
+<td width="52%" valign="top">
+
+<h3>🖥️ ziad@flutter-lab</h3>
+<img src="neofetch.svg" width="100%" alt="Ziad: Flutter developer, CS and AI student at SVNU"/>
+
+</td>
+</tr>
+</table>
+
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
