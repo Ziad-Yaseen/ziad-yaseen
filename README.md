@@ -43,6 +43,30 @@
 
 <img src="divider.svg" width="100%" alt=""/>
 
+<h2 align="center">✅ Proof of work: apps I built</h2>
+
+| Project               | What it does                                            | Stack                     | Link                                                         |
+| --------------------- | ------------------------------------------------------- | ------------------------- | ------------------------------------------------------------ |
+| **card.**             | Digital business cards, shared by QR or link, no server | Flutter, Cubit, SQLite    | Private code                                                 |
+| **Aranco**            | Converts between Arabic and Franco-Arabic as you type   | Flutter                   | [APKPure](https://apkpure.com/aranco/com.ziadyaseen.aranco)  |
+| **Ramadan Countdown** | Live countdown that changes with the Hijri calendar     | Flutter, Cubit, go_router | [Code](https://github.com/Ziad-Yaseen/ramadan_countdown)     |
+| **Workspace Booking** | Books the college workspace in one tap                  | Flutter                   | [Code](https://github.com/Ziad-Yaseen/workspace_booking_app) |
+| **cf_companion**      | Codeforces companion app                                | Flutter, Dio              |                                                              |
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project              | What it does                 | Stack                      | Link                                                    |
+| -------------------- | ---------------------------- | -------------------------- | ------------------------------------------------------- |
+| **Meals App**        | Meals app with local storage | Flutter, SQLite, go_router |                                                         |
+| **News Cloud**       | News reader                  | Flutter                    |                                                         |
+| **Glass Calculator** | Glass-style calculator       | Flutter                    | [Code](https://github.com/Ziad-Yaseen/glass_calculator) |
+
+</details>
+
+<img src="divider.svg" width="100%" alt=""/>
+
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
