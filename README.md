@@ -4,6 +4,10 @@
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=54C5F8&center=true&vCenter=true&width=780&lines=%F0%9F%93%B1+Open+to+Flutter+internships+%26+freelance;%F0%9F%9A%80+Building+Elmobarmej%2C+an+app+for+high+school+coders;%F0%9F%8F%86+Competitive+programmer+in+C%2B%2B%2C+training+for+ICPC;%F0%9F%8E%93+CS+%26+AI+student+at+SVNU" alt="Ziad Yaseen: Flutter developer and competitive programmer"/>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ziad-yaseen&label=Profile%20views&color=0e75b6&style=flat" alt="ziad-yaseen" />
 </p>
 
@@ -16,20 +20,21 @@
 
 ### About Me
 
--  Secound-level student at the **Faculty of Computers and Artificial Intelligence**.
--  Learning **Flutter** for mobile application development.
--  Actively practicing competitive programming and solving problems on **Codeforces** , **LeetCode** and in university contests.
--  Building cross-platform mobile applications using **Flutter & Dart**.
--  Competitive Programmer (C++), active on Codeforces and preparing for **ICPC 2026**.
--  Currently developing **Elmobarmej** (Educational Platform).
--  I enjoy customizing development environments and using tools like Figma & Canva for UI/UX.
--  **Goal:** Build a strong programming foundation to become a professional **Flutter App Developer**.
-  
+- Secound-level student at the **Faculty of Computers and Artificial Intelligence**.
+- Learning **Flutter** for mobile application development.
+- Actively practicing competitive programming and solving problems on **Codeforces** , **LeetCode** and in university contests.
+- Building cross-platform mobile applications using **Flutter & Dart**.
+- Competitive Programmer (C++), active on Codeforces and preparing for **ICPC 2026**.
+- Currently developing **Elmobarmej** (Educational Platform).
+- I enjoy customizing development environments and using tools like Figma & Canva for UI/UX.
+- **Goal:** Build a strong programming foundation to become a professional **Flutter App Developer**.
+
 ---
 
-###  Tech Stack & Tools
+### Tech Stack & Tools
 
 **Languages:**
+
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=dart,cpp,c,python,java" alt="Languages" />
@@ -37,6 +42,7 @@
 </p>
 
 **Frameworks & Technologies:**
+
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=flutter,androidstudio" alt="Frameworks" />
@@ -44,6 +50,7 @@
 </p>
 
 **Tools & Design:**
+
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,github,visualstudio,clion,figma,illustrator,linux,windows" alt="Tools" />
@@ -52,14 +59,15 @@
 
 ---
 
-###  Currently Learning & Exploring
+### Currently Learning & Exploring
+
 - Advanced State Management in Flutter (Bloc/Cubit, Riverpod).
 - Clean Architecture & SOLID Principles.
 - Advanced Graph Algorithms and Dynamic Programming for CP.
 
 ---
 
-###  Key Projects
+### Key Projects
 
 - **Elmobarmej (Educational Platform) | Flutter, Dart:** Currently developing a comprehensive educational application focusing on scalable architecture, state management, and a highly customized user interface.
 - **Toku Learning App | Flutter, Dart:** Built an interactive language learning application for English and Japanese vocabulary, featuring integrated audio pronunciation and a clean modular architecture.
@@ -71,7 +79,7 @@
 
 ---
 
-###  GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ziad-yaseen&theme=radical&hide_border=true" alt="Ziad's GitHub streak" height="170" />
@@ -80,8 +88,10 @@
 
 ---
 
-###  Competitive Programming
+### Competitive Programming
+
 ** Codeforces Stats**
+
 <p align="center">
   <!-- Codeforces Stats -->
   <a href="https://codeforces.com/profile/Dark_ZID">
@@ -90,6 +100,7 @@
 </p>
 
 ** Codeforces Rating Graph**
+
 <p align="center">
 <a href="https://codeforces.com/profile/Dark_ZID">
     <img src="https://codeforces-stats-jet.vercel.app/api/graph?username=Dark_ZID&theme=dark" alt="Ziad's Codeforces Rating Graph" />
@@ -98,6 +109,7 @@
 <br>
 
 ** Leetcode profile**
+
 <div align="center">
   <!-- LeetCode Stats -->
   <a href="https://leetcode.com/Ziad_Yaseen/">
@@ -108,12 +120,13 @@
 ---
 
 ### ⚡ Fun Facts
--  I love tweaking my OS with custom macOS themes and icons to create the perfect development environment.
--  When I'm not coding or debugging, you will probably find me playing *Yu-Gi-Oh! Master Duel* or brainstorming my next project idea.
+
+- I love tweaking my OS with custom macOS themes and icons to create the perfect development environment.
+- When I'm not coding or debugging, you will probably find me playing _Yu-Gi-Oh! Master Duel_ or brainstorming my next project idea.
 
 ---
 
-###  Let's Connect!
+### Let's Connect!
 
 <p align="center">
   <a href="mailto:ziadyaseen.dev@gmail.com">
