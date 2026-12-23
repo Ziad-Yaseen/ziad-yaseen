@@ -88,8 +88,6 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 </tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
-
 <h2 align="center">⚙️ How I work</h2>
 <img src="how-i-build.svg" width="100%" alt="How I build an app: idea, design, structure, state, data, testing, shipping"/>
 <img src="divider.svg" width="100%" alt=""/>
