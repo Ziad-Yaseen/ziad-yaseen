@@ -1,3 +1,4 @@
+<img src="banner.svg" width="100%" alt="Ziad Yaseen, Flutter Developer and Competitive Programmer"/>
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
