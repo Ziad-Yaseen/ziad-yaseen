@@ -148,7 +148,7 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
   <img src="https://skillicons.dev/icons?i=flutter,dart,cpp,c,java,python,firebase,sqlite&perline=8" alt="Flutter, Dart, C++, C, Java, Python, Firebase, SQLite"/>
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,clion,figma,linux,windows&perline=8" alt="Git, GitHub, VS Code, Android Studio, CLion, Figma, Linux, Windows"/>
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,androidstudio,clion,figma,ai,linux,windows&perline=10" alt="Git, GitHub, Visual Studio, VS Code, Android Studio, CLion, Figma, Illustrator, Linux, Windows"/>
 </p>
 
 <img src="divider.svg" width="100%" alt=""/>
