@@ -175,8 +175,6 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 </tr>
 </table>
 
----
-
 <h2 align="center">⚡ GitHub activity</h2>
 <p align="center">
   <picture>
