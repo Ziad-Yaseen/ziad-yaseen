@@ -1,11 +1,11 @@
 <img src="banner.svg" width="100%" alt="Ziad Yaseen, Flutter Developer and Competitive Programmer"/>
 <img src="open-to-work.svg" width="100%" alt="Open to internships and freelance: Flutter Mobile App Developer"/>
-<h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
-<h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=54C5F8&center=true&vCenter=true&width=780&lines=%F0%9F%93%B1+Open+to+Flutter+internships+%26+freelance;%F0%9F%9A%80+Building+Elmobarmej%2C+an+app+for+high+school+coders;%F0%9F%8F%86+Competitive+programmer+in+C%2B%2B%2C+training+for+ICPC;%F0%9F%8E%93+CS+%26+AI+student+at+SVNU" alt="Ziad Yaseen: Flutter developer and competitive programmer"/>
 </p>
+<h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
+<h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ziad-yaseen&label=Profile%20views&color=0e75b6&style=flat" alt="ziad-yaseen" />
