@@ -11,6 +11,7 @@
   <a href="https://codeforces.com/profile/Dark_ZID"><img src="btn-codeforces.svg" width="150" alt="Codeforces"/></a>
   <a href="https://leetcode.com/Ziad_Yaseen/"><img src="btn-leetcode.svg" width="150" alt="LeetCode"/></a>
 </p>
+<img src="card-app.svg" width="100%" alt="card.: digital business card app, no server, QR and link sharing, built with Flutter"/>
 <h1 align="center">Hi 👋, I'm Ziad Yaseen</h1>
 <h3 align="center">📱 Mobile App Developer (Flutter) | 🏆 Competitive Programmer | 🎓 CS Undergrad at SVNU FCAI</h3>
 
