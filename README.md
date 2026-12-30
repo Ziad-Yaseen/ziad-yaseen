@@ -1,19 +1,19 @@
-<img src="banner.svg" width="100%" alt="Ziad Yaseen, Flutter Developer and Competitive Programmer"/>
-<img src="open-to-work.svg" width="100%" alt="Open to internships and freelance: Flutter Mobile App Developer"/>
+<img src="assets/banner.svg" width="100%" alt="Ziad Yaseen, Flutter Developer and Competitive Programmer"/>
+<img src="assets/open-to-work.svg" width="100%" alt="Open to internships and freelance: Flutter Mobile App Developer"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=54C5F8&center=true&vCenter=true&width=780&lines=%F0%9F%93%B1+Open+to+Flutter+internships+%26+freelance;%F0%9F%9A%80+Built+card.+%7C+digital+business+cards%2C+no+server;%F0%9F%8F%86+Competitive+programmer+in+C%2B%2B%2C+training+for+ICPC;%F0%9F%8E%93+CS+%26+AI+student+at+SVNU" alt="Ziad Yaseen: Flutter developer, builder of card."/>
 </p>
 
 <p align="center">
-  <a href="mailto:ziadyaseen.dev@gmail.com"><img src="btn-email.svg" width="150" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/ziad-yaseen/"><img src="btn-linkedin.svg" width="150" alt="LinkedIn"/></a>
-  <a href="https://wa.me/201022561590"><img src="btn-whatsapp.svg" width="150" alt="WhatsApp"/></a>
-  <a href="https://codeforces.com/profile/Dark_ZID"><img src="btn-codeforces.svg" width="150" alt="Codeforces"/></a>
-  <a href="https://leetcode.com/Ziad_Yaseen/"><img src="btn-leetcode.svg" width="150" alt="LeetCode"/></a>
+  <a href="mailto:ziadyaseen.dev@gmail.com"><img src="assets/btn-email.svg" width="150" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/ziad-yaseen/"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn"/></a>
+  <a href="https://wa.me/201022561590"><img src="assets/btn-whatsapp.svg" width="150" alt="WhatsApp"/></a>
+  <a href="https://codeforces.com/profile/Dark_ZID"><img src="assets/btn-codeforces.svg" width="150" alt="Codeforces"/></a>
+  <a href="https://leetcode.com/Ziad_Yaseen/"><img src="assets/btn-leetcode.svg" width="150" alt="LeetCode"/></a>
 </p>
 
-<img src="card-app.svg" width="100%" alt="card.: digital business card app, no server, QR and link sharing, built with Flutter"/>
+<img src="assets/card-app.svg" width="100%" alt="card.: digital business card app, no server, QR and link sharing, built with Flutter"/>
 
 <h2 align="center">💼 Why hire me</h2>
 
@@ -43,7 +43,7 @@
 📫 <a href="mailto:ziadyaseen.dev@gmail.com">ziadyaseen.dev@gmail.com</a>
 </p>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center">✅ Proof of work: apps I built</h2>
 
@@ -67,7 +67,7 @@
 
 </details>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <table>
 <tr>
@@ -85,14 +85,14 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 
 </td>
 <td width="40%" align="center">
-<img src="about-orbit.svg" width="100%" alt="Animated orbit of Dart and C++"/>
+<img src="assets/about-orbit.svg" width="100%" alt="Animated orbit of Dart and C++"/>
 </td>
 </tr>
 </table>
 
 <h2 align="center">⚙️ How I work</h2>
-<img src="how-i-build.svg" width="100%" alt="How I build an app: idea, design, structure, state, data, testing, shipping"/>
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/how-i-build.svg" width="100%" alt="How I build an app: idea, design, structure, state, data, testing, shipping"/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center">📜 Certificates</h2>
 
@@ -105,7 +105,7 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 <p><a href="https://drive.google.com/file/d/19-UyTqO4l7qbvjTjsFnKCJSj5tI-d0sL/view?usp=sharing">View certificate →</a></p>
 </td>
 <td width="30%" align="center">
-<img src="medal-mvvm.svg" width="120" alt="MVVM certificate medal"/>
+<img src="assets/medal-mvvm.svg" width="120" alt="MVVM certificate medal"/>
 </td>
 </tr>
 <tr>
@@ -116,12 +116,12 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 <p><a href="https://drive.google.com/file/d/1U8EEaKtrm25BIgA6NA3_I2oZkM6-nPU3/view">View certificate →</a></p>
 </td>
 <td width="30%" align="center">
-<img src="medal-icpc.svg" width="120" alt="ICPC certificate medal"/>
+<img src="assets/medal-icpc.svg" width="120" alt="ICPC certificate medal"/>
 </td>
 </tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center">🔥 Toolbelt</h2>
 
@@ -153,7 +153,7 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,androidstudio,clion,figma,ai,linux,windows&perline=10" alt="Git, GitHub, Visual Studio, VS Code, Android Studio, CLion, Figma, Illustrator, Linux, Windows"/>
 </p>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <table>
 <tr>
@@ -171,7 +171,7 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
 <td width="52%" valign="top">
 
 <h3>🖥️ ziad@flutter-lab</h3>
-<img src="neofetch.svg" width="100%" alt="Ziad: Flutter developer, CS and AI student at SVNU"/>
+<img src="assets/neofetch.svg" width="100%" alt="Ziad: Flutter developer, CS and AI student at SVNU"/>
 
 </td>
 </tr>
@@ -184,7 +184,7 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
     <img src="https://streak-stats.demolab.com?user=Ziad-Yaseen&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=6E7781&stroke=D0D7DE" alt="Ziad's GitHub streak" width="640"/>
   </picture>
 </p>
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
   <picture>
@@ -193,4 +193,4 @@ I build <b>Flutter mobile apps</b>, and I like asking one question: <b>how far c
   </picture>
 </p>
 
-<img src="footer.svg" width="100%" alt="Thanks for visiting"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
